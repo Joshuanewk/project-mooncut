@@ -1,0 +1,15 @@
+node_modules
+dist
+.next
+out
+release
+.turbo
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.local
+coverage
+.eslintcache
+electron-vite.config.*.timestamp-*

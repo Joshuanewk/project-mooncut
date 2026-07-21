@@ -1,0 +1,29 @@
+{
+  "name": "mooncut",
+  "private": true,
+  "version": "0.1.0",
+  "description": "MoonCut — AI-powered professional video editing",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:desktop": "npm run dev -w @mooncut/desktop",
+    "dev:web": "npm run dev -w @mooncut/web",
+    "dev:api": "npm run dev -w @mooncut/api",
+    "build": "turbo run build",
+    "build:desktop": "npm run build -w @mooncut/desktop",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@10.9.2"
+}
